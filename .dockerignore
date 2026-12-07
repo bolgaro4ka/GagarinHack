@@ -1,0 +1,16 @@
+.env
+.local/
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+backend/static/
+campus-space.zip
+.git
+.ruff_cache
+**/node_modules
+**/dist
+**/__pycache__
+campus-backup.sql
+docs
