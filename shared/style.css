@@ -687,3 +687,14 @@ select:focus-visible {
     padding-top: 30px;
   }
 }
+@media (max-width: 620px) {
+  .tools { min-width: 0; }
+  .tools .compact {
+    display: block;
+    max-width: 65px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .brand { flex-shrink: 0; }
+}
